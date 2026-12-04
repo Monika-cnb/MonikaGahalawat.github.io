@@ -1,1 +1,472 @@
-Hello World
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Monika Gahalawat | Human-Centred AI Researcher</title>
+  <meta name="description" content="Dr Monika Gahalawat — researcher in human-centred AI, machine learning and behavioural computing. Explainable depression detection, head-motion analysis and multimodal behavioural data." />
+  <meta name="author" content="Monika Gahalawat" />
+
+  <!-- Social preview (update the URL once the site is live) -->
+  <meta property="og:title" content="Dr Monika Gahalawat | Human-Centred AI Researcher" />
+  <meta property="og:description" content="Explainable machine learning for behaviour and mental health." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Monika Gahalawat</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="CV/Monika_Gahalawat_CV.pdf" class="btn btn-small" target="_blank" rel="noopener">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">PhD · University of Canberra</p>
+          <h1>Dr Monika Gahalawat</h1>
+          <p class="hero-role">Researcher in Human-Centred AI, Machine Learning &amp; Behavioural Computing</p>
+          <p class="hero-summary">
+            I build explainable machine-learning models that read human behaviour, from head motion
+            and facial-expression dynamics to multimodal signals, and test whether they hold up
+            across people and cultures. 
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn">View my work</a>
+            <a href="CV/Monika_Gahalawat_CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
+          </div>
+          <!-- TODO: replace each href with your real profile URL -->
+          <ul class="social">
+            <li><a href="https://scholar.google.com/citations?user=Eg1VknAAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://github.com/Monika-cnb" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/monika-gahalawat-2189a2121/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="mailto:monika.gahalawat@canberra.edu.au">Email</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <!-- To use your photo: put it at assets/img/profile.jpg and replace the div below with:
+               <img src="assets/img/profile.jpg" alt="Monika Gahalawat" class="avatar" /> -->
+          <div class="avatar avatar-placeholder" aria-hidden="true">MG</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="venues">
+          <span>Published in</span>
+          <strong>ACM ICMI</strong><strong>PLOS ONE</strong><strong>IEEE TCDS</strong><strong>J. Information Warfare</strong><strong>ACIS</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH THEMES ============ -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Research</p>
+          <h2>What I work on</h2>
+        </div>
+        <div class="themes">
+          <article class="theme">
+            <div class="theme-icon" aria-hidden="true">01</div>
+            <h3>Explainable behavioural AI for mental health</h3>
+            <p>Interpretable models that detect and assess depression from fundamental head-motion units, with explanations that clinicians and researchers can inspect.</p>
+          </article>
+          <article class="theme">
+            <div class="theme-icon" aria-hidden="true">02</div>
+            <h3>Generalisable, cross-cultural evaluation</h3>
+            <p>Testing whether behavioural biomarkers still work across datasets, populations and cultures, not just on the data they were trained on.</p>
+          </article>
+          <article class="theme">
+            <div class="theme-icon" aria-hidden="true">03</div>
+            <h3>Human-centred &amp; responsible AI</h3>
+            <p>Interdisciplinary studies of how people interact with digital services and AI: eye tracking, surveys, social-media analysis and AI literacy.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected projects &amp; the skills behind them</h2>
+          <p class="section-intro">Each card shows what the project was, my role, and the skills I built or used in it.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="mental-health">Mental health</button>
+          <button class="chip" data-filter="behaviour">Behavioural ML</button>
+          <button class="chip" data-filter="signals">Physiological signals</button>
+          <button class="chip" data-filter="responsible">Human-centred &amp; responsible AI</button>
+        </div>
+
+        <!-- HOW TO ADD A FIGURE TO A CARD:
+             put an image in assets/img/projects/ and replace <div class="card-media ..."></div> with
+             <img class="card-media" src="assets/img/projects/your-figure.png" alt="Short description" />
+             HOW TO ADD TOOLS: add <li>PyTorch</li> etc. to the card's skill list. I only listed skills the CV
+             ties to each project, so add the specific libraries you actually used. -->
+
+        <div class="cards">
+
+          <!-- 1 -->
+          <article class="card" data-tags="mental-health behaviour">
+            <div class="card-media media-1"><span>PhD · Core work</span></div>
+            <div class="card-body">
+              <p class="card-meta">2023 · ACM ICMI (2 papers) &nbsp;|&nbsp; 2025 · arXiv preprint</p>
+              <h3>Explainable depression detection via head motion</h3>
+              <p>Developed machine-learning models that classify depression and estimate its severity from head-pose data, and explained which motion patterns drive each prediction.</p>
+              <p class="role"><strong>Role:</strong> First author; lead researcher</p>
+              <ul class="skills">
+                <li>Machine learning</li><li>Explainability</li><li>Head-pose analysis</li><li>Classification &amp; regression</li><li>Model evaluation</li>
+              </ul>
+              <div class="card-links">
+                <a href="#publications">Papers</a>
+                <!-- <a href="https://github.com/YOUR-USERNAME/REPO" target="_blank" rel="noopener">Code</a> -->
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="card" data-tags="behaviour">
+            <div class="card-media media-3"><span>Behavioural ML</span></div>
+            <div class="card-body">
+              <p class="card-meta">2021 · ACM ICMI &nbsp;|&nbsp; 2025 · PLOS ONE</p>
+              <h3>Predicting human-centred traits from head and face dynamics</h3>
+              <p>Explainable prediction of human-centred traits from head motion, later extended with facial-expression dynamics in a journal article.</p>
+              <p class="role"><strong>Role:</strong> Co-author (ICMI 2021); co-first author (PLOS ONE 2025)</p>
+              <ul class="skills">
+                <li>Facial-expression analysis</li><li>Head-motion features</li><li>Multimodal data</li><li>Explainability</li>
+              </ul>
+              <div class="card-links">
+                <a href="https://doi.org/10.1371/journal.pone.0313883" target="_blank" rel="noopener">PLOS ONE</a>
+                <!-- <a href="https://github.com/YOUR-USERNAME/REPO" target="_blank" rel="noopener">Code</a> -->
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+<article class="card" data-tags="signals">
+  <div class="card-media media-6"><span>Physiological signals</span></div>
+  <div class="card-body">
+    <p class="card-meta">2021 · IEEE TCDS &nbsp;|&nbsp; 2025 · ACIS</p>
+    <h3>Physiological signal analysis: EEG &amp; fNIRS</h3>
+    <p>A survey of EEG-based neuromarketing: how brain signals are used to study consumer responses. Later work fused EEG and fNIRS signals in a tri-domain approach to classify cognitive workload in a Stroop task.</p>
+    <p class="role"><strong>Role:</strong> Co-author with equal contribution (IEEE TCDS 2021); co-author (ACIS 2025)</p>
+    <ul class="skills">
+      <li>EEG</li><li>fNIRS</li><li>Literature survey</li><li>Multimodal signal fusion</li><li>Classification</li>
+    </ul>
+    <div class="card-links">
+      <a href="#publications">Papers</a>
+      <!-- <a href="https://doi.org/YOUR-DOI" target="_blank" rel="noopener">IEEE TCDS</a> -->
+    </div>
+  </div>
+</article>
+
+
+          <!-- 4 -->
+          <article class="card" data-tags="responsible behaviour">
+            <div class="card-media media-5"><span>Research Assistant</span></div>
+            <div class="card-body">
+              <p class="card-meta">Sep 2025 – Sep 2026 · submitted to JEIM</p>
+              <h3>Multilingual access to government digital services</h3>
+              <p>Interdisciplinary study of how users interact with Services Australia content and how multilingual content availability affects them.</p>
+              <p class="role"><strong>Role:</strong> Study design &amp; data collection lead</p>
+              <ul class="skills">
+                <li>Eye tracking</li><li>Qualtrics</li><li>Survey design</li><li>Behavioural interaction analysis</li>
+              </ul>
+		<div class="card-links">
+  			<a href="#publications">Paper (under review)</a>
+		</div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="card" data-tags="responsible">
+            <div class="card-media media-4"><span>Research Assistant</span></div>
+            <div class="card-body">
+              <p class="card-meta">May 2023 – Jun 2024 · J. Information Warfare</p>
+              <h3>Foreign influence in the 2022 US midterm elections</h3>
+              <p>Managed a cross-disciplinary project analysing large-scale Twitter data with policy, governance and computer-science experts, and turned complex data into interpretable findings.</p>
+              <p class="role"><strong>Role:</strong> Project manager; data pipeline &amp; analysis; co-author</p>
+              <ul class="skills">
+                <li>Data cleaning</li><li>Feature extraction</li><li>Quantitative analysis</li><li>Project management</li>
+              </ul>
+              <div class="card-links">
+                <a href="#publications">Paper</a>
+              </div>
+            </div>
+          </article>          
+
+          <!-- 6 -->
+          <article class="card" data-tags="mental-health responsible">
+            <div class="card-media media-7"><span>Award · InnovationACT</span></div>
+            <div class="card-body">
+              <p class="card-meta">2026 · Runner-up, $1,000 team prize</p>
+              <h3>VR tools to identify early symptoms of PTSD</h3>
+              <p>A collaborative project proposing virtual-reality tools for identifying early signs of post-traumatic stress disorder, recognised in the InnovationACT competition.</p>
+              <p class="role"><strong>Role:</strong> Team member</p>
+              <ul class="skills">
+                <li>Innovation &amp; pitching</li><li>Interdisciplinary teamwork</li><li>Mental-health technology</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="card" data-tags="responsible">
+            <div class="card-media media-8"><span>Research Assistant</span></div>
+            <div class="card-body">
+              <p class="card-meta">Apr 2026 – present</p>
+              <h3>AI literacy &amp; responsible AI use in early-career professionals</h3>
+              <p>A cross-faculty study of the AI literacy and responsible-AI capabilities that early-career professionals need.</p>
+              <p class="role"><strong>Role:</strong> Research Assistant</p>
+              <ul class="skills">
+                <li>Structured literature review</li><li>Thematic analysis</li><li>Responsible AI</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Experience</p>
+          <h2>Research, teaching &amp; service</h2>
+        </div>
+
+        <ol class="timeline">
+          <li>
+            <span class="tl-date">Apr 2026 – present</span>
+            <h3>Research Assistant: AI literacy &amp; responsible AI</h3>
+            <p class="tl-org">Faculty of Science and Technology, University of Canberra</p>
+            <p>Cross-faculty research on AI literacy, with structured literature reviews and thematic analysis of responsible-AI and adoption challenges.</p>
+          </li>
+          <li>
+            <span class="tl-date">Sep 2025 – present</span>
+            <h3>Research Assistant: Government digital services</h3>
+            <p class="tl-org">Faculty of Science and Technology, University of Canberra</p>
+            <p>Designed and ran eye-tracking and Qualtrics survey studies on multilingual content and user interaction with Services Australia.</p>
+          </li>
+          <li>
+            <span class="tl-date">Aug 2024 – present</span>
+            <h3>Review Coordinator, ACIS 2024  &amp; 2025 &amp; 2026 · Systems Officer, AAIS</h3>
+            <p class="tl-org">Australasian Conference on Information Systems</p>
+            <p>Coordinate end-to-end conference operations across multiple tracks: submissions, reviewers, author communication and program scheduling.</p>
+          </li>
+          <li>
+            <span class="tl-date">Jan 2025 – present</span>
+            <h3>Unit Lecturer · Sessional Tutor · Mentor</h3>
+            <p class="tl-org">Faculty of Science and Technology, University of Canberra</p>
+            <p>Delivered the full lecture program for <em>Information Systems in Organisations</em> (Sem 2 2026). Tutor across undergraduate and postgraduate units, and mentor student teams on academic and industry projects.</p>
+          </li>
+          <li>
+            <span class="tl-date">Sep 2024 – Dec 2024</span>
+            <h3>Postgraduate Researcher</h3>
+            <p class="tl-org">School of Computing Science, University of Glasgow, UK</p>
+            <p>Depression assessment from head-pose data using state-of-the-art ML, improving predictive performance, robustness and explainability.</p>
+          </li>
+          <li>
+            <span class="tl-date">May 2023 – Jun 2024</span>
+            <h3>Research Assistant: Twitter data analysis</h3>
+            <p class="tl-org">Faculty of Science and Technology, University of Canberra</p>
+            <p>Managed a cross-disciplinary analysis of large-scale Twitter data from the 2022 US midterms, from data-cleaning pipelines to a peer-reviewed publication.</p>
+          </li>
+        </ol>
+
+        <div class="education">
+          <h3>Education</h3>
+          <div class="edu-grid">
+            <div class="edu">
+              <span class="edu-year">2026</span>
+              <strong>PhD</strong>, University of Canberra
+              <p>Thesis: <em>Developing Explanatory Predictive Models for Human-Centred Applications</em></p>
+            </div>
+            <div class="edu">
+              <span class="edu-year">2018</span>
+              <strong>M.Tech, Computer Science &amp; Engineering</strong>, IIT Roorkee
+              <p>Thesis: <em>Exploring the impact of Age and Gender on Sentiment Analysis</em></p>
+            </div>
+            <div class="edu">
+              <span class="edu-year">2016</span>
+              <strong>B.E., Computer Science &amp; Engineering</strong>, Punjab University
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PUBLICATIONS ============ -->
+    <section id="publications" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Publications</p>
+          <h2>Papers</h2>
+          <p class="section-intro">* equal contribution</p>
+        </div>
+
+        <div class="pubs">
+          <h3 class="pub-group">Journal articles &amp; preprints</h3>
+          <article class="pub">
+            <span class="pub-tag">PLOS ONE · 2025</span>
+            <p class="pub-title">Explainable human-centered traits from head motion and facial expression dynamics</p>
+            <p class="pub-authors">S. Madan*, <b>M. Gahalawat*</b>, T. Guha, R. Goecke, R. Subramanian</p>
+            <p class="pub-venue">PLOS ONE, vol. 20, no. 1, e0313883</p>
+            <div class="pub-links"><a href="https://doi.org/10.1371/journal.pone.0313883" target="_blank" rel="noopener">DOI</a></div>
+          </article>
+          <article class="pub">
+            <span class="pub-tag tag-pre">Preprint · 2025</span>
+            <p class="pub-title">On the validity of head motion patterns as generalisable depression biomarkers</p>
+            <p class="pub-authors"><b>M. Gahalawat</b>, M. Bilalpur, R. F. Rojas, J. F. Cohn, R. Goecke, R. Subramanian</p>
+            <p class="pub-venue">arXiv:2505.23427</p>
+            <div class="pub-links"><a href="https://arxiv.org/abs/2505.23427" target="_blank" rel="noopener">arXiv</a></div>
+          </article>
+          <article class="pub">
+            <span class="pub-tag">J. Information Warfare · 2024</span>
+            <p class="pub-title">Foreign influence in the 2022 US midterm elections: a case study in foreign interference and election meddling</p>
+            <p class="pub-authors">M. Jensen, S.-D. Bachmann, R. Subramanian, <b>M. Gahalawat</b></p>
+            <p class="pub-venue">Journal of Information Warfare, vol. 23, no. 2, pp. 44–66</p>
+          </article>
+          <article class="pub">
+            <span class="pub-tag">IEEE TCDS · 2021</span>
+            <p class="pub-title">A survey on neuromarketing using EEG signals</p>
+            <!-- TODO: replace with the full author list, with your name in <b></b> and * on equal contributors -->
+            <p class="pub-authors">V. Khurana et al. (incl. <b>M. Gahalawat</b>; equal contribution)</p>
+            <p class="pub-venue">IEEE Transactions on Cognitive and Developmental Systems, vol. 13, no. 4, pp. 732–749</p>
+          </article>
+
+          <h3 class="pub-group">Conference proceedings</h3>
+          <article class="pub">
+            <span class="pub-tag">ACIS · 2025</span>
+            <p class="pub-title">Tri-domain EEG–fNIRS fusion approach for Stroop-based cognitive workload classification</p>
+            <p class="pub-authors">I. W. Manawadu, <b>M. Gahalawat</b>, R. F. Rojas, G. Chetty, R. Subramanian</p>
+            <p class="pub-venue">ACIS 2025 Proceedings</p>
+          </article>
+          <article class="pub">
+            <span class="pub-tag">ACM ICMI · 2023</span>
+            <p class="pub-title">Explainable depression detection via head motion patterns</p>
+            <p class="pub-authors"><b>M. Gahalawat</b>, R. Fernandez Rojas, T. Guha, R. Subramanian, R. Goecke</p>
+            <p class="pub-venue">Proc. 25th International Conference on Multimodal Interaction, pp. 261–270</p>
+          </article>
+          <article class="pub">
+            <span class="pub-tag">ACM ICMI · 2023</span>
+            <p class="pub-title">Explainable depression detection using multimodal behavioural cues</p>
+            <p class="pub-authors"><b>M. Gahalawat</b></p>
+            <p class="pub-venue">Proc. 25th International Conference on Multimodal Interaction, pp. 721–725</p>
+          </article>
+          <article class="pub">
+            <span class="pub-tag">ACM ICMI · 2021</span>
+            <p class="pub-title">Head matters: Explainable human-centered trait prediction from head motion dynamics</p>
+            <p class="pub-authors">S. Madan, <b>M. Gahalawat</b>, T. Guha, R. Subramanian</p>
+            <p class="pub-venue">Proc. 2021 International Conference on Multimodal Interaction, pp. 435–443</p>
+          </article>
+
+          <h3 class="pub-group">Prepared</h3>
+          <article class="pub">
+            <span class="pub-tag tag-pre">To be submitted</span>
+            <p class="pub-title">Designing for trusted support: A stakeholder-grounded HCI framework for addressing trauma-related change</p>
+            <p class="pub-authors">R. V. Selvakumaran, <b>M. Gahalawat</b>, S. Schmidt, R. Subramanian</p>
+          </article>
+
+	<h3 class="pub-group">Under review</h3>
+	<article class="pub">
+ 	<span class="pub-tag tag-pre">J. Enterprise Information Management · submitted</span>
+  	<p class="pub-title">Multilingual government websites and public value: A cognitive appraisal perspective</p>
+ 	<article>
+</article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Skills</p>
+          <h2>Toolkit</h2>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>ML &amp; deep learning</h3>
+            <ul class="skills"><li>TensorFlow</li><li>Keras</li><li>PyTorch</li><li>Scikit-learn</li><li>Hugging Face Transformers</li><li>Supervised learning</li><li>Model evaluation</li><li>Explainability</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Programming &amp; analysis</h3>
+            <ul class="skills"><li>Python</li><li>Excel</li><li>Statistical data cleaning</li><li>Aggregation &amp; interpretation</li><li>Data visualisation</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Human-centred research</h3>
+            <ul class="skills"><li>Behavioural data analysis</li><li>Facial &amp; head-motion analysis</li><li>Multimodal data</li><li>Survey research</li><li>Eye tracking</li><li>Qualtrics</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Research practice &amp; leadership</h3>
+            <ul class="skills"><li>Literature reviews</li><li>Thematic analysis</li><li>Manuscript preparation</li><li>Research reporting</li><li>Project coordination</li><li>Teaching &amp; mentoring</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWS ============ -->
+    <section id="news" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">News</p>
+          <h2>Recent updates</h2>
+        </div>
+        <!-- Add new items at the top -->
+        <ul class="news">
+          <li><span>Sep 2026</span><p>Our team was runner-up in the InnovationACT competition for VR tools for early PTSD symptom identification.</p></li>
+          <li><span>Sem 2 2026</span><p>Delivered the full lecture program for <em>Information Systems in Organisations</em> at the University of Canberra.</p></li>
+          <li><span>2026</span><p>Completed my PhD at the University of Canberra.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2>Let's talk</h2>
+        <p>I'm open to research-focused roles in academia and industry: human-centred AI, behavioural ML and responsible AI.</p>
+        <a class="btn btn-light" href="mailto:monika.gahalawat@canberra.edu.au">monika.gahalawat@canberra.edu.au</a>
+        <p class="contact-place">Canberra, Australia</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Monika Gahalawat · <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
