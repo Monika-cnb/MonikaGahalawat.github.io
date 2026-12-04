@@ -22,7 +22,7 @@
   --serif: "Literata", Georgia, "Times New Roman", serif;
   --sans: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --margin-col: 200px;     /* the notebook margin */
+  --margin-col: 200px;    
   --max: 1080px;
 }
 
